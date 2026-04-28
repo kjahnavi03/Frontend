@@ -1,0 +1,20 @@
+<h2>Audio Player</h2>
+
+<!-- Current Song -->
+<p>{{ audioList[currentIndex].title }}</p>
+
+<!-- Audio Element -->
+<audio #audioPlayer controls preload="metadata">
+  <source [src]="audioList[currentIndex].url" type="audio/mpeg">
+</audio>
+
+<!-- Buttons -->
+<div>
+  <button (click)="previous()">⏮ Previous</button>
+
+  <button (click)="togglePlay()">
+    {{ isPlaying ? '⏸ Pause' : '▶ Play' }}
+  </button>
+
+  <button (click)="next()">⏭ Next</button>
+</div>

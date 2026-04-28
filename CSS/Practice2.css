@@ -1,0 +1,17 @@
+div{
+    height: 100px;
+    width: 100px;
+
+    border: 10px solid black;
+    
+    background-image: url(../Assets/6th_image.jpg);
+
+    background-size: cover;
+
+    position: fixed;
+
+    /* top: 100; */
+    right: 0;
+
+    z-index: 1;
+}

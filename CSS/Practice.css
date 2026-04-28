@@ -1,0 +1,96 @@
+/* #box{
+    background-color: blue;
+ } 
+
+.heading{
+    color: red;
+ } */
+
+ /*
+ h1,h2,h3{
+    color: red;
+ }
+*/
+
+
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button{
+    background-color: green;
+}
+
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+
+
+#Outer{
+    font-size: 25px;
+}
+
+#Inner{
+    font-size: 10px;
+}
+
+#Task3{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+#hw1{
+    height: 100px;
+    width: 100px;
+    background-color:yellow;
+    border-radius: 50%;
+}
+
+#hw2{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+}
+#NavBar{
+    background-color: black;
+    color: white;
+    border: 5px solid red;
+}
+
+#Amazon{
+    color: orange;
+    font-size: 25px;
+}
+
+#button2{
+    background-color: orange;
+    color: grey;
+    text-transform: capitalize;
+}
+
+span{
+    margin-right: 150px;
+}
+
+.Layout{
+    height: 100px;
+    width: 100px;
+    border: 2px solid;
+}
+
+#box1{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: bisque;
+    background-image: url(../Assets/6th_image.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100%;
+    right: 100%;
+    z-index: -1;
+}

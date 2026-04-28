@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #dff1e8;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 520px;
+    margin: auto;
+}
+
+.contact-form {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ---------- RADIO FIX ---------- */
+.choice {
+    display: block;        /* So each option appears on its own line */
+    font-weight: normal;
+    margin: 6px 0;
+}
+
+.choice input {
+    margin-right: 6px;     /* space between radio and text */
+    vertical-align: middle;
+}
+
+/* ---------- CHECKBOX FIX ---------- */
+.checkbox-row {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.checkbox-row input {
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0f8c6f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d775f;
+}
+
+/* ----- Radio Buttons (same line) ----- */
+.radio-row {
+    margin-bottom: 6px;
+}
+
+.radio-row label {
+    display: inline-block;
+    vertical-align: middle;
+    font-weight: normal;
+}
+
+.radio-row input {
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+/* ----- Checkbox Same Line ----- */
+.checkbox-row label {
+    display: inline-block;
+    vertical-align: middle;
+    font-weight: normal;
+}
+
+.checkbox-row input {
+    vertical-align: middle;
+    margin-right: 6px;
+}
